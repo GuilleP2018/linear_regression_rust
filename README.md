@@ -1,3 +1,3 @@
-### Linear regression in Rust
+# Linear regression in Rust
 
-# Using the ndarray crate, create a linear regression test as ML practice
+### Using the ndarray crate, create a linear regression test as ML practice
